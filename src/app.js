@@ -43,7 +43,6 @@ app.use('/api/auth', authRoutes);
 app.use('/api/meetings', meetingRoutes);
 app.use('/api/action-items', actionItemRoutes);
 app.use('/api/evaluation', evaluationRoutes);
-
 // 404 handler
 app.use((req, res) => {
   res.status(404).json({
