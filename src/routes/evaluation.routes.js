@@ -20,8 +20,8 @@ router.get('/', (req, res) => {
   res.status(200).json({
     candidateName: 'Harsha',
     email: 'tricor.claude@gmail.com',
-    repositoryUrl: 'https://github.com/harsha/meeting-intelligence-service',
-    deployedUrl: process.env.DEPLOYED_URL || 'https://meeting-intelligence.onrender.com',
+    repositoryUrl: 'https://github.com/Harsha07r/Hintro_Assignment',
+    deployedUrl: 'https://meeting-intelligence-service-bnga.onrender.com',
     externalIntegration: 'Telegram Bot API',
     features: [
       'Authentication',
