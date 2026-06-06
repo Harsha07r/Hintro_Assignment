@@ -15,7 +15,7 @@ const options = {
     servers: [
       {
         url: process.env.NODE_ENV === 'production'
-          ? process.env.DEPLOYED_URL || 'https://meeting-intelligence.onrender.com'
+          ? 'https://meeting-intelligence-service-bnga.onrender.com'
           : `http://localhost:${process.env.PORT || 3000}`,
         description: process.env.NODE_ENV === 'production' ? 'Production server' : 'Development server',
       },
