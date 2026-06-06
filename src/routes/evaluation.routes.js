@@ -19,7 +19,7 @@ const router = express.Router();
 router.get('/', (req, res) => {
   res.status(200).json({
     candidateName: 'Harsha',
-    email: 'tricor.claude@gmail.com',
+    email: 'harshaalapati1324@gmail.com',
     repositoryUrl: 'https://github.com/Harsha07r/Hintro_Assignment',
     deployedUrl: 'https://meeting-intelligence-service-bnga.onrender.com',
     externalIntegration: 'Telegram Bot API',
